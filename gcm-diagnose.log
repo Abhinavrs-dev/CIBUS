@@ -1,0 +1,164 @@
+﻿Diagnose log at 2026-12-05T22:09:30Z
+
+AppPath: C:\Program Files\Git\ucrt64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\ucrt64\bin\
+Version: 3.1.0+5c25c980e233961639704b4201a1e0e0e8a32326
+
+------------
+Diagnostic: Environment
+Outcome: Success
+Log:
+OSType: Windows
+OSVersion: 10.0.26300.0
+Reading environment variables
+Variables:
+USERPROFILE=C:\Users\abhin
+LOGONSERVER=\\ABHINAVDELL
+CommonProgramW6432=C:\Program Files\Common Files
+USERDOMAIN=ABHINAVDELL
+AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP=1
+PLINK_PROTOCOL=ssh
+TMP=C:\Users\abhin\AppData\Local\Temp
+ALLUSERSPROFILE=C:\ProgramData
+Path=C:/Program Files/Git/ucrt64/libexec/git-core;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Users\abhin\bin;C:\Users\abhin\AppData\Roaming\Antigravity\bin;C:\Python315\Scripts\;C:\Python315\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\WSL\;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Users\abhin\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\abhin\AppData\Local\Programs\Python\Python313\;C:\Users\abhin\AppData\Local\Programs\Python\Launcher\;C:\Users\abhin\AppData\Local\Microsoft\WindowsApps;C:\Users\abhin\AppData\Local\Programs\Microsoft VS Code\bin;C:\msys64\ucrt64\bin;C:\Users\abhin\AppData\Roaming\npm;C:\Users\abhin\AppData\Local\Programs\cursor\resources\app\bin
+EFC_13932_1592913036=1
+PROCESSOR_ARCHITECTURE=AMD64
+ChocolateyLastPathUpdate=134408565711680067
+COMPUTERNAME=ABHINAVDELL
+CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS=1
+ProgramData=C:\ProgramData
+CHROME_DEVTOOLS_MCP_JS=C:\Users\abhin\AppData\Local\Programs\antigravity\resources\app.asar.unpacked\node_modules\chrome-devtools-mcp\build\src\bin\chrome-devtools-mcp.js
+TERM=xterm-256color
+TMPDIR=C:\Users\abhin\AppData\Local\Temp
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+HOME=C:\Users\abhin
+CommonProgramFiles=C:\Program Files\Common Files
+GIT_TRACE2_PARENT_SID=fef8840e-d26d-4e44-8c9b-64ec9977c485
+OneDrive=C:\Users\abhin\OneDrive
+CHROME_DEVTOOLS_MCP_NO_CONFIG_DISCOVERY=1
+ComSpec=C:\WINDOWS\system32\cmd.exe
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW;.CPL
+EFC_13932_4126798990=1
+NUMBER_OF_PROCESSORS=8
+SESSIONNAME=Console
+SystemRoot=C:\WINDOWS
+ProgramFiles=C:\Program Files
+windir=C:\WINDOWS
+MSYSTEM=UCRT64
+APPDATA=C:\Users\abhin\AppData\Roaming
+PUBLIC=C:\Users\Public
+ProgramFiles(x86)=C:\Program Files (x86)
+GIT_TRACE2_PARENT_NAME=diagnose
+TEMP=C:\Users\abhin\AppData\Local\Temp
+USERDOMAIN_ROAMINGPROFILE=ABHINAVDELL
+CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS=1
+GIT_EXEC_PATH=C:/Program Files/Git/ucrt64/libexec/git-core
+OneDriveConsumer=C:\Users\abhin\OneDrive
+LOCALAPPDATA=C:\Users\abhin\AppData\Local
+HOMEDRIVE=C:
+USERNAME=abhin
+ChocolateyInstall=C:\ProgramData\chocolatey
+OS=Windows_NT
+PSModulePath=C:\Users\abhin\OneDrive\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+SystemDrive=C:
+PROCESSOR_LEVEL=6
+HOMEPATH=\Users\abhin
+LC_CTYPE=C.UTF-8
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 189 Stepping 1, GenuineIntel
+PROCESSOR_REVISION=bd01
+DriverData=C:\Windows\System32\Drivers\DriverData
+ProgramW6432=C:\Program Files
+------------
+Diagnostic: File system
+Outcome: Success
+Log:
+Temporary directory is 'C:\Users\abhin\AppData\Local\Temp\'
+Checking basic file I/O
+Writing to temporary file 'C:\Users\abhin\AppData\Local\Temp\3eec451d908616f7504faa36'
+Reading from temporary file 'C:\Users\abhin\AppData\Local\Temp\3eec451d908616f7504faa36'
+Deleting temporary file 'C:\Users\abhin\AppData\Local\Temp\3eec451d908616f7504faa36'
+Testing IFileSystem instance
+UserHomePath: C:\Users\abhin
+UserDataDirectoryPath: C:\Users\abhin\.gcm
+GetCurrentDirectory(): D:\Cibus
+------------
+Diagnostic: Networking
+Outcome: Success
+Log:
+Checking networking and HTTP stack
+Creating HTTP client
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com
+Sending HEAD request to https://example.com
+Acquiring free TCP port
+Got port 49187
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:49187/
+Waiting for loopback connection
+Writing response
+Waiting for response data
+Loopback connection data OK
+------------
+Diagnostic: Git
+Outcome: Success
+Log:
+Getting Git version
+Git version is '2.56.1.windows.2'
+Locating current repository
+Git repository at 'D:/Cibus/.git'
+Listing all Git configuration
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=openssl
+file:C:/Program Files/Git/etc/gitconfig	http.sslcainfo=C:/Program Files/Git/ucrt64/etc/ssl/certs/ca-bundle.crt
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.ff=only
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=main
+file:C:/Users/abhin/.gitconfig	user.email=abhinavofficial@gmail.com
+file:C:/Users/abhin/.gitconfig	user.name=abhinavrs-dev
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/Abhinavrs-dev/CIBUS.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+------------
+Diagnostic: Credential storage
+Outcome: Success
+Log:
+Credential store is: Windows Credential Manager
+Writing test credential...
+Reading test credential...
+Deleting test credential
+------------
+Diagnostic: Microsoft Entra authentication
+Outcome: Success
+Log:
+Checking Git Credential Manager MSAL token cache
+CacheDirectory: C:\Users\abhin\.gcm
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\abhin\.gcm\msal.cache
+Creating cache helper
+Verifying MSAL token cache persistence
+Checking shared Microsoft developer tool MSAL token cache
+CacheDirectory: C:\Users\abhin\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\abhin\AppData\Local\.IdentityService\msal.cache
+Creating cache helper
+Verifying MSAL token cache persistence
+------------
+Diagnostic: GitHub API
+Outcome: Success
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint

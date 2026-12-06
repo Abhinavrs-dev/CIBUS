@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env
+.env.local
+.env.*.local
+out/
+dist/
+build/
+.vercel/
+.cibus-data/
+
+cibus-temp/
+*.tsbuildinfo
